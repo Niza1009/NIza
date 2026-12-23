@@ -1,4 +1,4 @@
-# Lumière & Botanica — Haute Botanicals
+MIRA LOVIRA
 ### Complete Full-Stack Skincare E-Commerce & Atelier Management System
 
 An editorial-grade, full-stack skincare boutique e-commerce web application crafted with **Next.js 14 (App Router)**, **TypeScript**, **PostgreSQL**, **Prisma ORM**, and **Tailwind CSS**.
